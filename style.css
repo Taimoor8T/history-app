@@ -1,0 +1,87 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f7d6bf, #f0bfa4);
+  color: #5a3e36;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Main container */
+.container {
+  background-color: rgba(255, 248, 240, 0.9);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 12px 40px rgba(121, 85, 72, 0.3);
+  border: 1px solid rgba(230, 190, 170, 0.5);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #7a4c39;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.7);
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.2rem;
+  color: #a35f40;
+}
+
+/* Custom card list layout */
+#events {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.event-card {
+  background: rgba(255, 241, 228, 0.85);
+  border-left: 6px solid #f08c42;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  box-shadow: 1px 1px 6px rgba(195, 133, 80, 0.3);
+}
+
+.event-card:hover {
+  background-color: rgba(255, 230, 200, 0.95);
+  transform: scale(1.02);
+}
+
+.event-year {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #9b4f24;
+  margin-bottom: 0.4rem;
+}
+
+.event-text {
+  font-size: 1rem;
+  color: #6d4223;
+  line-height: 1.5;
+}
+
+/* Error styling */
+#error {
+  color: #d84b3f;
+  font-weight: bold;
+  padding-top: 1rem;
+  text-align: center;
+}
